@@ -155,6 +155,12 @@ public class TelaPrincipal extends JPanel {
 
         mostrarResultado(caminho);
 
+        if (busca instanceof BuscaBFS) {
+            painelVisualizacaoGrafo.destacarCaminhoBFS(caminho);
+        } else if (busca instanceof BuscaDFS) {
+            painelVisualizacaoGrafo.destacarCaminhoDFS(caminho);
+        }
+
         painelBusca.getTxtOrigem().setText("");
         painelBusca.getTxtDestino().setText("");
         painelBusca.getTxtOrigem().requestFocus();
